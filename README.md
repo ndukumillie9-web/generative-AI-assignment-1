@@ -1,1 +1,1 @@
-# generative-AI-assignment-1
+My name is Milcah Nduku Mutuku
